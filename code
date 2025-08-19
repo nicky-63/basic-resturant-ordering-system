@@ -1,0 +1,49 @@
+import java. util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    int t =0;
+		System.out.println("Welcme to CMR restaurant");
+		Scanner uv=new Scanner(System.in);
+		System.out.print("Hello please enter your name: ");
+		String str=uv.nextLine();
+		System.out.print(" what do you like to have: ");
+		System.out.print("1.Dal fry-40\n 2.Paneer Butter Masala-100\n 3.Chiken Curry-120\n 4.Fish Fry-100\n 5.Tomato Curry-30\n");
+		System.out.println("select from the menu");
+		int n=uv.nextInt();
+		System.out.println("enter your quantity: ");
+		int q=uv.nextInt();
+		switch(n)
+		{
+		    case 1:
+		        t = q*40;
+		    System.out.println("you have selected dal fry pay "+t);
+		    break;
+		    case 2:
+		        t = q*100;
+		    System.out.println("you have selected paneer butter masala pay "+t);
+		    break;
+		    case 3:
+		        t=q*120;
+		       System.out.println("you have selected chicken curry pay "+t);
+		       break;
+		    case 4:
+		        t=q*100;
+		       System.out.println("you have selected fish fry pay "+t);
+		       break;
+		    case 5:
+		        t=q*30;
+		       System.out.println("you have selected tomato curry pay "+t);
+		       break;
+		                 
+		}
+		
+		int amount = uv.nextInt();
+		if(t==amount){
+		    System.out.println("your order has been placed please kindly wait.");
+		}
+		else{
+		    System.out.println("Invalid order");
+		}
+	}
+}
